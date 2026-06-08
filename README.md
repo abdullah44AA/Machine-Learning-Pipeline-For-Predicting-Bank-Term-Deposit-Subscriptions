@@ -1,0 +1,2 @@
+# Machine-Learning-Pipeline-For-Predicting-Bank-Term-Deposit-Subscriptions
+A production Grade Machine Learning Pipeline For Predicting Bank Term Deposit Subscriptions. Features strict environment routing, robust categorical encoding, and stratified data splitting. Benchmarks discrete Logistic Regression against an OLS Linear Regression engine, evaluating class imbalances using a 5-Fold Cross-Validation workflow
